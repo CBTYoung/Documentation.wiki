@@ -1,13 +1,11 @@
 ### Description
-A guest can log in by providing the identifying information.
-After successful login process, the user is identified as a subscribed user.
+A Patient will be able to see their details.
 ### Actors
- guest user.
+Patient.
 ### Pre conditions
-1. The user is not logged in yet.
-2. The user is from a guest user
+1. The Patient is logged in yet.
 ### Parameters
- email, password.  
+N/A
 ### Post conditions 
 the user is identified as a subscribed user.
 ### Sequence of events
