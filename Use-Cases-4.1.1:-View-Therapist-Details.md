@@ -7,12 +7,13 @@ Patient.
 ### Parameters
 N/A
 ### Post conditions 
-the user is identified as a subscribed user.
+The User will be presented an overview of their details.
 ### Sequence of events
-1. The user enters the required information .
-2. find the user's information in database.
-3. The user assigned to subscribed user.
+1. The Patient asks for their details.
+2. The system retrieves the relevant data for the Patient.
+3. The system shows them their overview.
 ### Alternative flows
-1. No user with the given user identifier exists.
-> 1. The user try to log in with a non existing user identifier or incorrect password.
-> 2. The system returns a matching error message to the user. 
+1. The Patient is not logged in, and is treated as a Guest.
+> 1. The Guest asks for their details.
+> 2. The system retrieves the relevant data for the Guest.
+> 3. The system shows them their overview.
