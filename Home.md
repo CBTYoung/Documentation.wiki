@@ -8,6 +8,7 @@
 
 ## Application Design Document
 * [Use Cases](https://github.com/CBTYoung/Documentation/wiki/Use-Cases)
+* [Class Diagram](https://github.com/CBTYoung/Documentation/wiki/Class-Diagram)
 * [Acceptance Tests](https://github.com/CBTYoung/Documentation/wiki/Acceptance-Tests)
 * [White Diagram](https://github.com/CBTYoung/Documentation/wiki/White-Diagram---version-0)
 * [Architecture Model](https://github.com/CBTYoung/Documentation/wiki/Architecture-Model)
