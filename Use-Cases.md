@@ -1,7 +1,7 @@
 ## 1. Guest:
 [Case 1.1 - Add New Guest](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-1.1-Add-New-Guest)
 
-[Case 1.2 - Connect Guest to Terapist](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-1.2-Connect-Guest-to-Terapist)
+[Case 1.2 - Connect Guest to Therapist](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-1.2-Connect-Guest-to-Therapist)
 
 ## 2. Fill Reports:
 [Case 2.1 - Add A New CBT Report](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.1-Add-a-CBT-Report)
