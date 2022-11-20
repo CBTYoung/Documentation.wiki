@@ -8,13 +8,13 @@ Guest, Therapist.
 ### Parameters
 Name, ID.
 ### Post conditions 
-The user is has identifying information as a Therapist in the system.
+The user has identifying information as a Therapist in the system.
 ### Sequence of events
 1. The User picks the option to register as Therapist.
 2. The user enters the required information.
 3. Verify user details.
-4. The User gets an approval message..
+4. The User gets an approval message.
 ### Alternative flows
 1. A user with the given user identifier exists.
-> 1. The user try to register with a non existing user identifiers.
+> 1. The user tries to register with a non existing user identifiers.
 > 2. The system returns a matching error message to the user. 
