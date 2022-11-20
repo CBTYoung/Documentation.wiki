@@ -8,3 +8,4 @@ Glossary
 * Automatic Thought: A negative thought that happens during an event that usually disappears afterwards and cannot be addressed during the therapy session.
 * Automatic Thought Response: A negative thought that happens during an event that usually disappears afterwards, doesn’t disappear and is instead addressed during the therapy session.
 * Paper form: A form consisting of event (what happened?), emotion (how did you feel?), thoughts (what did you think?), response (how do you respond?) which is the main part of the therapy currently.
+* Module: An assignment which the Patient can do. A Therapist can unlock modules for the Patient depending on their progress.
