@@ -13,7 +13,7 @@
 * [White Diagram](https://github.com/CBTYoung/Documentation/wiki/White-Diagram---version-0)
 * [Architecture Model](https://github.com/CBTYoung/Documentation/wiki/Architecture-Model)
 
-**Version 1 :**
+**Iteration 1 :**
 * [Acceptance Tests Implementation](https://github.com/CBTYoung/Documentation/wiki/Acceptance-Tests-Implementation)
 * [Unit Tests](https://github.com/CBTYoung/Documentation/wiki/Unit-Tests)
 * [Parallel tests](https://github.com/CBTYoung/Documentation/wiki/Parallel-Tests)
