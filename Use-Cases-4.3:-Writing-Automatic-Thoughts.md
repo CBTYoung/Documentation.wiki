@@ -1,5 +1,5 @@
 ### Description
-The Patient inputs an Automatic Thought, and the server must save the thought on the external server.
+The Patient inputs an Automatic Thought, and the server saves the thought on the external server.
 ### Actors
 Patient, External Server.
 ### Pre conditions
