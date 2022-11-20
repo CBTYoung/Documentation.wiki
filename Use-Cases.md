@@ -1,22 +1,22 @@
 [example](https://github.com/CBTYoung/Documentation/wiki/example)
 ## 1. Guest:
-[Case 1.1 - Add New Guest](https://github.com/CBTYoung/Documentation/wiki/Use-Cases---1.1-Add-New-Guest)
+[Case 1.1: Add New Guest](https://github.com/CBTYoung/Documentation/wiki/Use-Cases---1.1-Add-New-Guest)
 
-[Case 1.2 - Connect Guest to Therapist](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-1.2-Connect-Guest-to-Therapist)
+[Case 1.2: Connect Guest to Therapist](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-1.2-Connect-Guest-to-Therapist)
 
 ## 2. Fill Reports:
-[Case 2.1 - Add A New CBT Report](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.1-Add-a-CBT-Report)
+[Case 2.1: Add A New CBT Report](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.1-Add-a-CBT-Report)
 
-[Case 2.2.1 - Make A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.2.1-Make-a-CBT-Report-Draft)
+[Case 2.2.1: Make A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.2.1-Make-a-CBT-Report-Draft)
 
-[Case 2.2.2 - Add A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.2.2-Add-a-CBT-Report-Draft)
+[Case 2.2.2: Add A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.2.2-Add-a-CBT-Report-Draft)
 
-[Case 2.3 - Filling a CBT Report](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.3-Filling-a-CBT-Report)
+[Case 2.3: Filling a CBT Report](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.3-Filling-a-CBT-Report)
 
 ## 3. View Reports:
 
 ## 4. Patient:
-[Case 4.1 - View Details](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-4.1:-View-Details)
+[Case 4.1: View Details](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-4.1:-View-Details)
 
 [Case 4.2 - Save Data on External Server](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-4.2-Save-Data-on-External-Server)
 
