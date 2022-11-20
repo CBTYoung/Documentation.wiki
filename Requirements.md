@@ -1,7 +1,7 @@
 # Functional Requirements
 ## 1. Guest:
 1. The System must support adding a new Guest. A Guest doesn’t have a Therapist that can update their modules.
-2. The System must support connecting a Guest to a Therapist. After the connection is made, the Guest becomes a Patient of that Therapist, and the 3. 3. Guest’s progress is transferred to the Therapist.
+2. The System must support connecting a Guest to a Therapist. After the connection is made, the Guest becomes a Patient of that Therapist, and the Guest’s progress is transferred to the Therapist.
 4. The System must support logging in an existing Guest. Before the Guest’s local history will be deleted, they will be warned.
 5. The System will save all data the Guest inputs locally on the phone.
 ## 2. Fill Reports:
