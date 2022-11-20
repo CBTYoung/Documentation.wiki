@@ -22,7 +22,5 @@ the user is identified as a subscribed user.
 
 ### Alternative flows
 1. No user with the given user identifier exists.
-
-   1.1. The user try to log in with a non existing user identifier or incorrect password.
-
-   1.2. The system returns a matching error message to the user. 
+> 1. The user try to log in with a non existing user identifier or incorrect password.
+> 2. The system returns a matching error message to the user. 
