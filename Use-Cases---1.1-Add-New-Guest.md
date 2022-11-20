@@ -3,9 +3,9 @@ When a user first enters the system, he can enter as a Guest.
 ## Actors
 Guest
 ## Preconditions
-N/A
+None.
 ## Parameters
-N/A
+None.
 ## Post Conditions
 The user will be registered locally as a Guest, and have Guest functions.
 ## Sequence Of Events
