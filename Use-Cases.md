@@ -27,11 +27,11 @@
 [Case 4.5: Taking Photo of Report](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-4.4-Taking-Photo-of-Report)
 
 ## 5. Therapist:
-[Case 5.1: A User Can Register As A Therapist](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.1-A-User-Can-Register-As-A-Therapist)
+[Case 5.1: A User Can Register As A Therapist](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.1:-A-User-Can-Register-As-A-Therapist)
 
-[Case 5.2: A User Can Login As a Therapist](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.2-A-User-Can-Login-As-A-Therapist)
+[Case 5.2: A User Can Login As a Therapist](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.2:-A-User-Can-Login-As-A-Therapist)
 
-[Case 5.3: Add a New Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.3-Add-A-New-Patient)
+[Case 5.3: Add a New Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.3:-Add-A-New-Patient)
 
-[Case 5.4: Remove A Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.4-Remove-A-Patient)
+[Case 5.4: Remove A Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.4:-Remove-A-Patient)
 ## 6. System:
