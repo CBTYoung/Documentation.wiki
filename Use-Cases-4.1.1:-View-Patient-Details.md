@@ -3,11 +3,11 @@ A Patient will be able to see their details.
 ### Actors
 Patient.
 ### Pre conditions
-1. The Patient is logged in yet.
+1. The Patient is logged in.
 ### Parameters
 N/A
 ### Post conditions 
-The User will be presented an overview of their details.
+The Patient will be presented an overview of their details.
 ### Sequence of events
 1. The Patient asks for their details.
 2. The system retrieves the relevant data for the Patient.
