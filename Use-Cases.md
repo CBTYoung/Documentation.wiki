@@ -1,5 +1,5 @@
 ## 1. Guest:
-[Case 1.1 - Add New Guest](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-1.1---Add-New-Guest)
+[Case 1.1 - Add New Guest](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-1.1-Add-New-Guest)
 
 [Case 1.2 - Connect Guest to Terapist](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-1.2-Connect-Guest-to-Terapist)
 
