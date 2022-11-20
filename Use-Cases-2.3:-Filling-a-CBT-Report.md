@@ -1,1 +1,1 @@
-[Case 2.3.1: Current Date Automatically Chosen](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.3:-Filling-a-CBT-Report/Current-Date-Automatically-Chosen)
+[Case 2.3.1: Current Date Automatically Chosen](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.3.1:-Current-Date-Automatically-Chosen)
