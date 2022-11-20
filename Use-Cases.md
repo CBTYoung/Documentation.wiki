@@ -6,7 +6,7 @@
 ## 3. View Reports:
 
 ## 4. Patient:
-[Case 4.1 - View Details](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-4.1-View-Details)
+[Case 4.1 - View Details](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-4.1:-View-Details)
 
 [Case 4.2 - Save Data on External Server](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-4.2-Save-Data-on-External-Server)
 
