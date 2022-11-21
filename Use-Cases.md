@@ -20,6 +20,14 @@
 
 [Case 3.3: Watch Previous reports](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-Case-3.3:-Watch-Previous-reports)
 
+[Case 3.4: See a Report](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-Case-3.4:-See-Report)
+
+[Case 3.5: Manage Report](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-Case-3.5:-Manage-Report)
+
+[Case 3.6: Save Achievements](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-Case-3.6:-Save-Achievements)
+
+[Case 3.7: Analyze Data For Achievements](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-Case-3.7:-Analyze-Data-For-Achievements)
+
 ## 4. Patient:
 [Case 4.1: View Details](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-4.1:-View-Details)
 
