@@ -15,7 +15,9 @@
 
 ## 3. View Reports:
 [Case 3.1: View Calendar](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-3.1:-View-Calendar)
+
 [Case 3.2: View Chosen Day](https://github.com/CBTYoung/Documentation/wiki/Use-Cases/Case-3.2:-View-Chosen-Day)
+
 [Case 3.3: Watch Previous reports](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-Case-3.3:-Watch-Previous-reports)
 
 ## 4. Patient:
