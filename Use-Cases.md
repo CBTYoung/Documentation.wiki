@@ -14,6 +14,7 @@
 [Case 2.3: Filling a CBT Report](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.3:-Filling-a-CBT-Report)
 
 ## 3. View Reports:
+[Case 3.1: View Calendar](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-3.1:-View-Calendar)
 
 ## 4. Patient:
 [Case 4.1: View Details](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-4.1:-View-Details)
