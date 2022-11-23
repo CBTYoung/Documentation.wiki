@@ -49,4 +49,6 @@
 [Case 5.3: Add a New Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.3:-Add-A-New-Patient)
 
 [Case 5.4: Remove A Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.4:-Remove-A-Patient)
+
+[Case 5.5: Get summary of a Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.5:-Get summary of a Patient)
 ## 6. System:
