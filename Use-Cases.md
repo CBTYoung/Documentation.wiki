@@ -52,4 +52,6 @@
 
 [Case 5.5: Get Summary Of A Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.5:-Get-Summary-Of-A-Patient)
 
+[Case 5.6: Get Reports Of A Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.5:-Get-Reports-Of-A-Patient)
+
 ## 6. System:
