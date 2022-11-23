@@ -54,6 +54,6 @@
 
 [Case 5.6: Get Reports Of A Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.6:-Get-Reports-Of-A-Patient)
 
-[Case 5.7: Change Modules Of A Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.7:-Change-Modules-Of-A-Patient)
+[Case 5.7: Change Open Modules Of A Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.7:-Change-Open-Modules-Of-A-Patient)
 
 ## 6. System:
