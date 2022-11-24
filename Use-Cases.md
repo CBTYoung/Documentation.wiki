@@ -57,4 +57,4 @@
 [Case 5.7: Change Open Modules Of A Patient](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-5.7:-Change-Open-Modules-Of-A-Patient)
 
 ## 6. System:
-[Case 6.1: Scheduled Notifications](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-6.1:-Scheduled Notifications)
+[Case 6.1: Scheduled Notifications](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-6.1:-Scheduled-Notifications)
