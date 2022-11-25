@@ -1,8 +1,6 @@
 [Case 2.3.1: Current Date Automatically Chosen](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.3.1:-Current-Date-Automatically-Chosen)
 
-[Case 2.3.2.1: Write What Happened](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.3.2.1:-Write-What-Happened)
-
-[Case 2.3.2.2: Choose from List What Happened](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.3.2.1:-Choose-from-List-What-Happened)
+[Case 2.3.2: Write What Happened](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.3.2:-Write-What-Happened)
 
 [Case 2.3.3: Describe Emotions](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.3.3:-Describe-Emotions)
 
