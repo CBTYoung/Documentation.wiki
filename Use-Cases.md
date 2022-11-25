@@ -9,7 +9,7 @@
 ## 2. Fill Reports:
 [Case 2.1: Add A New CBT Report](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.1:-Add-a-CBT-Report)
 
-[Case 2.2.1: Make A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.2.1:-Make-a-CBT-Report-Draft)
+[Case 2.2.1: Make A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.2.2:-Make-a-CBT-Report-Draft)
 
 [Case 2.2.2: Add A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.2.2:-Add-a-CBT-Report-Draft)
 
