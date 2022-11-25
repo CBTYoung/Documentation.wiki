@@ -9,7 +9,7 @@ After successful login process, the user is identified as a patient in the syste
 ### Parameters
 Identifying information given by his therapist.  
 ### Post conditions 
-the user is his' therapist patient.
+the user is his therapist patient.
 ### Sequence of events
 1. The user enters the required information.
 2. find the user's information in database.
