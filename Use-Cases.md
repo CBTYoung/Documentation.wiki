@@ -11,7 +11,7 @@
 
 [Case 2.2.1: Make A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.2.2:-Make-a-CBT-Report-Draft)
 
-[Case 2.2.2: Add A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.2.2:-Save-a-CBT-Report-Draft)
+[Case 2.2.2: Save A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.2.2:-Save-a-CBT-Report-Draft)
 
 [Case 2.3: Filling a CBT Report](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.3:-Filling-a-CBT-Report)
 
