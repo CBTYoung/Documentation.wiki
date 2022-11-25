@@ -4,6 +4,8 @@
 
 [Case 1.2: Connect Guest to Therapist](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-1.2:-Connect-Guest-to-Therapist)
 
+[Case 1.4: Save Data](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-Case-1.4:-Save-Data)
+
 ## 2. Fill Reports:
 [Case 2.1: Add A New CBT Report](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-2.1:-Add-a-CBT-Report)
 
