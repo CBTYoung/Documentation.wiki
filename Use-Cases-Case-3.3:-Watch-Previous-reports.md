@@ -1,9 +1,9 @@
 ### Description
 The system will let the user watch his previous reports in a list that will be ordered by date.
 ### Actors
- Guest\ Patient.
+Guest, Patient.
 ### Pre conditions
-none.
+The user is logged in.
 ### Parameters
 none.
 ### Post conditions 
