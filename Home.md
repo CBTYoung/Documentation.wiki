@@ -12,10 +12,10 @@
 * [Data Object Diagram](https://github.com/CBTYoung/Documentation/wiki/Data-Object-Diagram)
 * [Entity Relationship Diagram](https://github.com/CBTYoung/Documentation/wiki/Entity-Relationship-Diagram)
 * [Class Diagram](https://github.com/CBTYoung/Documentation/wiki/Class-Diagram)
-* [Unit Tests](https://github.com/CBTYoung/Documentation/wiki/Unit-Tests)
+* [Class Invariants](https://github.com/CBTYoung/Documentation/wiki/Class-Invariants)
 
 ## Implementation
 * [Acceptance Tests Implementation](https://github.com/CBTYoung/Documentation/wiki/Acceptance-Tests-Implementation)
-* [Class Invariants](https://github.com/CBTYoung/Documentation/wiki/Class-Invariants)
+* [Unit Tests](https://github.com/CBTYoung/Documentation/wiki/Unit-Tests)
 * [Parallel tests](https://github.com/CBTYoung/Documentation/wiki/Parallel-Tests)
 * [Statechart diagrams](https://github.com/CBTYoung/Documentation/wiki/Statechart-diagrams)
