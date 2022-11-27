@@ -16,6 +16,6 @@
 
 ## Implementation
 * [Acceptance Tests Implementation](https://github.com/CBTYoung/Documentation/wiki/Acceptance-Tests-Implementation)
-* [Unit Tests](https://github.com/CBTYoung/Documentation/wiki/Unit-Tests)
+* [Class Invariants](https://github.com/CBTYoung/Documentation/wiki/Class-Invariants)
 * [Parallel tests](https://github.com/CBTYoung/Documentation/wiki/Parallel-Tests)
 * [Statechart diagrams](https://github.com/CBTYoung/Documentation/wiki/Statechart-diagrams)
