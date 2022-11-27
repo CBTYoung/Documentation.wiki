@@ -19,3 +19,6 @@
 * [Unit Tests](https://github.com/CBTYoung/Documentation/wiki/Unit-Tests)
 * [Parallel tests](https://github.com/CBTYoung/Documentation/wiki/Parallel-Tests)
 * [Statechart diagrams](https://github.com/CBTYoung/Documentation/wiki/Statechart-diagrams)
+
+## Diagrams
+* [Diagrams](https://app.diagrams.net/#G1616w577mgSgSkjv72p0kS6QCxsylTvJe)
