@@ -19,7 +19,7 @@
 # Automatic Thoughts Response
 * Thought is not empty.
 * Response is not empty.
-# Active Fill:
+# Active Fill
 * Event is not empty.
-# Body Part Selection:
+# Body Part Selection
 * Body part is not empty.
