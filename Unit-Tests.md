@@ -1,22 +1,22 @@
-# Scheduled notifications:
+# Scheduled notifications
 * Message is not empty
 * Notification is sent later than right now.
-# Guest:
+# Guest
 * Has a name.
-# Therapist:
+# Therapist
 * Has a name
 * Has a username
-# Patient:
+# Patient
 * Has a name
 * Has a username
-# Summary:
+# Summary
 * Not empty.
-# Achievements:
+# Achievements
 * Has a name 
 * Has an image.
-# Automatic Thoughts:
+# Automatic Thoughts
 * Thought is not empty.
-# Automatic Thoughts Response:
+# Automatic Thoughts Response
 * Thought is not empty.
 * Response is not empty.
 # Active Fill:
