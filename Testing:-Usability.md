@@ -1,0 +1,2 @@
+### The application should receive on average a score of 68 or higher in the System Usability Scale (SUS):
+We will conduct an experiment with testers running the app, and then have them take the System Usability Scale test and expect them to score above 68.
