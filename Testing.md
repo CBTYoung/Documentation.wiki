@@ -3,4 +3,3 @@
 * [Safety & Security](https://github.com/CBTYoung/Documentation/wiki/Testing:-Safety-&-Security)
 * [Portability](https://github.com/CBTYoung/Documentation/wiki/Testing:-Portability)
 * [Usability](https://github.com/CBTYoung/Documentation/wiki/Testing:-Usability)
-* [Storage](https://github.com/CBTYoung/Documentation/wiki/Testing:-Storage)
