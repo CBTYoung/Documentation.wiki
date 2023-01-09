@@ -15,6 +15,7 @@
 * [Class Diagram](https://github.com/CBTYoung/Documentation/wiki/Class-Diagram)
 * [Class Invariants](https://github.com/CBTYoung/Documentation/wiki/Class-Invariants)
 * [Package Hierarchy Diagram](https://github.com/CBTYoung/Documentation/wiki/Package-Hierarchy-Diagram)
+* [Testing](https://github.com/CBTYoung/Documentation/wiki/Testing)
 
 ## Implementation
 * [Acceptance Tests Implementation](https://github.com/CBTYoung/Documentation/wiki/Acceptance-Tests-Implementation)
