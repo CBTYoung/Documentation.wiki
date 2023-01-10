@@ -19,10 +19,10 @@
 * [Testing](https://github.com/CBTYoung/Documentation/wiki/Testing)
 
 ## Implementation
-* [Acceptance Tests Implementation](https://github.com/CBTYoung/Documentation/wiki/Acceptance-Tests-Implementation)
-* [Unit Tests](https://github.com/CBTYoung/Documentation/wiki/Unit-Tests)
-* [Parallel tests](https://github.com/CBTYoung/Documentation/wiki/Parallel-Tests)
-* [Statechart diagrams](https://github.com/CBTYoung/Documentation/wiki/Statechart-diagrams)
+* [Acceptance Tests Implementation]
+* [Unit Tests]
+* [Parallel tests]
+* [Statechart diagrams]
 
 ## Diagrams
 * [Diagrams](https://app.diagrams.net/#G1616w577mgSgSkjv72p0kS6QCxsylTvJe)
