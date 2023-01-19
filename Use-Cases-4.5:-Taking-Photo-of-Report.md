@@ -1,0 +1,2 @@
+* [Use Case 4.5.1: Save an Existing Photo](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-4.5.1:-Save-an-Existing-Photo)
+* [Use Case 4.5.2: Take A New Photo](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-4.5.2:-Take-A-New-Photo)
