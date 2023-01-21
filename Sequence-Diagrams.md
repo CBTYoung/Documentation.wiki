@@ -15,8 +15,6 @@
 
 [Sequence Diagram 2.2.2: Save A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Sequence-Diagram-2.2.2:-Save-a-CBT-Report-Draft)
 
-[Sequence Diagram 2.3: Filling a CBT Report](https://github.com/CBTYoung/Documentation/wiki/Sequence-Diagram-2.3:-Filling-a-CBT-Report)
-
 ## 3. View Reports:
 [Sequence Diagram 3.1: View Calendar](https://github.com/CBTYoung/Documentation/wiki/Sequence-Diagram-3.1:-View-Calendar)
 
