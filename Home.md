@@ -2,7 +2,6 @@
  [CBTYoung Proof Of Concept](https://github.com/CBTYoung/Documentation/wiki/POV)
 
 **Glossary:**
-
 [CBTYoung Glossary](https://github.com/CBTYoung/Documentation/wiki/Glossary)
 
 ## Application Requirements Document
