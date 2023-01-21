@@ -1,1 +1,1 @@
-![classDiagram YoungCBT v 1-Seq-4 2 drawio](https://user-images.githubusercontent.com/63108058/213521185-f5229543-4ca4-461c-86a9-c04af40de6a0.png)
+![classDiagram YoungCBT v 1-Seq-4 2 drawio](https://user-images.githubusercontent.com/63108058/213875851-a3b9c42b-9d08-4ee5-b736-35ace7c63b6b.png)
