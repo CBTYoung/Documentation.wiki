@@ -1,4 +1,3 @@
-[example](https://github.com/CBTYoung/Documentation/wiki/example)
 ## 1. Guest:
 [Case 1.1: Add New Guest](https://github.com/CBTYoung/Documentation/wiki/Use-Cases-1.1:-Add-New-Guest)
 
