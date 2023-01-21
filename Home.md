@@ -1,4 +1,4 @@
- [CBTYoung Proof Of Concept](https://github.com/CBTYoung/Documentation/wiki/POV)
+ [CBTYoung Proof Of Concept](https://github.com/CBTYoung/Documentation/wiki/POC)
 
 [CBTYoung Glossary](https://github.com/CBTYoung/Documentation/wiki/Glossary)
 
