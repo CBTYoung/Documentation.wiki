@@ -1,2 +1,1 @@
-we can say that the action for achieveing the data is the same as Sequence Diagram 3.2
-
+![classDiagram YoungCBT v 1-seq-3 2 drawio](https://user-images.githubusercontent.com/63450628/213884311-ef5338d1-7464-4f5b-8eaa-6adc68e8e104.png)
