@@ -1,8 +1,7 @@
- [CBTYoung Proof Of Concept](https://github.com/CBTYoung/Documentation/wiki/POC)
-
 [CBTYoung Glossary](https://github.com/CBTYoung/Documentation/wiki/Glossary)
 
 ## First Iteration 
+* [CBTYoung Proof Of Concept](https://github.com/CBTYoung/Documentation/wiki/POC)
 * [First Iteration - Application Requirements Document](https://github.com/CBTYoung/Documentation/wiki/First-Iteration-Application-Requirements-Document)
 * [First Iteration - Application Design Document](https://github.com/CBTYoung/Documentation/wiki/First-Iteration-Application-Design-Document)
 
