@@ -7,8 +7,6 @@
 * [First Iteration - Application Design Document](https://github.com/CBTYoung/Documentation/wiki/First-Iteration-Application-Design-Document)
 
 
-
-
 ## Implementation
 * Acceptance Tests Implementation
 * Unit Tests
