@@ -2,6 +2,11 @@
 
 [CBTYoung Glossary](https://github.com/CBTYoung/Documentation/wiki/Glossary)
 
+## First Iteration 
+* [First Iteration - Application Requirements Document](https://github.com/CBTYoung/Documentation/wiki/First-Iteration-Application-Requirements-Document)
+* [First Iteration - Application Design Document](https://github.com/CBTYoung/Documentation/wiki/First-Iteration-Application-Design-Document)
+
+
 ## Application Requirements Document
 * [Requirements](https://github.com/CBTYoung/Documentation/wiki/Requirements)
 * [Implementation constraints](https://github.com/CBTYoung/Documentation/wiki/Implementation-constraints)
