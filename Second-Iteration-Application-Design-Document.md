@@ -1,3 +1,7 @@
+* [Architecture Model](https://github.com/CBTYoung/Documentation/wiki/Architecture-Model-2)
+
+
+
 # same links
 
 * [Use Cases](https://github.com/CBTYoung/Documentation/wiki/Use-Cases)
