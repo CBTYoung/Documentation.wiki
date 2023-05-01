@@ -1,3 +1,5 @@
+# same links
+
 * [Use Cases](https://github.com/CBTYoung/Documentation/wiki/Use-Cases)
 * [Architecture Model](https://github.com/CBTYoung/Documentation/wiki/Architecture-Model)
 * [Data Object Diagram](https://github.com/CBTYoung/Documentation/wiki/Data-Object-Diagram)
