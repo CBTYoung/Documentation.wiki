@@ -5,9 +5,9 @@
 * [Architecture Model](https://github.com/CBTYoung/Documentation/wiki/Architecture-Model-2)
 
 ## 3. Data Model
-* [Data Object Diagram](https://github.com/CBTYoung/Documentation/wiki/Data-Object-Diagram) *
-* [Data Objects Relationships](https://github.com/CBTYoung/Documentation/wiki/Data-Objects-Relationships) *
-* [Entity Relationship Diagram](https://github.com/CBTYoung/Documentation/wiki/Entity-Relationship-Diagram) *
+* [Data Object Diagram](https://github.com/CBTYoung/Documentation/wiki/Data-Object-Diagram_V2) *
+* [Data Objects Relationships](https://github.com/CBTYoung/Documentation/wiki/Data-Objects-Relationships_V2) *
+* [Entity Relationship Diagram](https://github.com/CBTYoung/Documentation/wiki/Entity-Relationship-Diagram_V2) *
 (database??)
 
 ## 4. Behavioral Analysis
