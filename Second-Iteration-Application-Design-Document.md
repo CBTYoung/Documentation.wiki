@@ -23,5 +23,5 @@
 
 ## 7. Testing
 * [Unit Testing](https://github.com/CBTYoung/Documentation/wiki/Unit-Testing-V2)
-* [Testing](https://github.com/CBTYoung/Documentation/wiki/Testing-V2)
+* [Testing](https://github.com/CBTYoung/Documentation/wiki/Testing)
 
