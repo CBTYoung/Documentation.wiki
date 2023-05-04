@@ -3,6 +3,5 @@
 * [Fill Report: Emotion Page](https://github.com/CBTYoung/Documentation/wiki/User-Interface-Draft-V2:-Fill-Report:-Emotion-Page)
 * [Fill Report: Thought Page](https://github.com/CBTYoung/Documentation/wiki/User-Interface-Draft-V2:-Fill-Report:-Thought-Page)
 * [Fill Report: Response Page](https://github.com/CBTYoung/Documentation/wiki/User-Interface-Draft-V2:-Fill-Report:-Response-Page)
-* [Fill Report: Response Page](https://github.com/CBTYoung/Documentation/wiki/User-Interface-Draft-V2:-Fill-Report:-Response-Page)
 * [Edit & View Reports Page](https://github.com/CBTYoung/Documentation/wiki/User-Interface-Draft-V2:-Edit-&-View-Reports)
 * [Camera Page](https://github.com/CBTYoung/Documentation/wiki/User-Interface-Draft-V2:-Camera-Page)
