@@ -1,0 +1,3 @@
+![Final Project View Report](https://user-images.githubusercontent.com/63108058/236209527-2bcdf889-3dd1-4b49-8a9b-547debae086b.jpg)
+
+This image shows a filled report, in which there are sections for what happened, the feelings of the person, their thoughts and their response. There are also buttons to delete and edit the report at the top right of the screen, and also an option to exit the report view.
