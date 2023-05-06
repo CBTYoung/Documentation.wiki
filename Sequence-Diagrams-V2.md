@@ -10,7 +10,7 @@
 ## 2. Fill Reports:
 [Sequence Diagram 2.1: Add A New CBT Report](https://github.com/CBTYoung/Documentation/wiki/Sequence-Diagram-2.1:-Add-a-CBT-Report-V2)
 
-[Sequence Diagram 2.2.1: Make A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Sequence-Diagram-2.2.2:-Make-a-CBT-Report-Draft-V2)
+[Sequence Diagram 2.2.1: Make A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Sequence-Diagram-2.2.1:-Make-a-CBT-Report-Draft-V2)
 
 [Sequence Diagram 2.2.2: Save A CBT Report Draft](https://github.com/CBTYoung/Documentation/wiki/Sequence-Diagram-2.2.2:-Save-a-CBT-Report-Draft-V2)
 
