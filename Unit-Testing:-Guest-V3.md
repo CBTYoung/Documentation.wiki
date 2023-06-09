@@ -31,6 +31,9 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
     const date1 = new Date(Date.now());
     const formatdate = new Date(`${new Date().getFullYear()}/${new Date().getMonth()+1}`);
     const changeCreationDate = (report: ActiveFill, creationDate: Date) => new ActiveFill(report.getEvent(), report.getEmotion(), report.getBodyPart()?.getPart(), report.getthought(), report.getResponse(), report.getIndex(), report.getEventDate(), creationDate);
+```
+### 1. Guest Add Reports Tests
+```typescript
     describe("Guest add reports tests", () => {
         beforeEach(async () => await wipe_guest());
         test('checking add report with one report', async () =>{
@@ -55,19 +58,6 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
             expect(guest.reports.getReport(1)).toBe(report2); 
         });
 
-        test('checking add report with two report', async () =>{
-            const date = new Date(Date.now());
-            const report1 = fill1;
-            const report2 = fill2;
-            const guest = new Guest();
-            await guest.addReport(report1);
-            expect(guest.reports.getReportAmount()).toBe(1);
-            await guest.addReport(report2);
-            expect(guest.reports.getReportAmount()).toBe(2);
-            expect(guest.reports.getReport(0)).toBe(report1);
-            expect(guest.reports.getReport(1)).toBe(report2); 
-        });
-
         test('checking add report with camera report', async () =>{
             const date = new Date(Date.now());
             const report1 =  cameraContext;
@@ -77,7 +67,19 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
             expect(guest.reports.getReport(0)).toBe(report1);
         });
     });
+```
 
+#### 1.1. Checking Add Report With One Report
+When we add a report to an empty report pool, we expect the size to be 1.
+
+#### 1.2. Checking Add Report With Two Reports
+When we add a report to a report pool, we expect the size to increase by 1. Here we check it twice.
+
+#### 1.3. Checking Add Report With Camera
+When we add a report photo through camera context, we expect the size to increase by 1.
+
+### 2. Paitent Create Reports Tests
+```typescript
     describe("Paitent create reports tests", () => {
         beforeEach(async () => await wipe_guest());
         test('checking create report with good data', async () =>{
@@ -164,9 +166,33 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
             expect(guest.reports.getReportAmount()).toBe(2);
         });
     });
+```
+#### 2.1. Checking Create Report With Good Data
+When we add a report with correct data, we expect it's data to be correct and the report pool size to increase by 1.
 
+#### 2.2. Checking Create Report With Bad Event Data
+When we add a report with incorrect data, we expect the report pool size to stay the same.
 
+#### 2.3. Checking Create Report With Invalid Date
+When we add a report with an invalid date, we expect the report pool size to stay the same.
 
+#### 2.4. Checking Create Report With Only Data
+When we add a report with event only, we expect it's data to be correct and the report pool size to increase by 1.
+
+#### 2.5. Checking Create Report With Two Data
+When we add a report with event only, we expect it's data to be correct and the report pool size to increase by 1. Here We check it twice.
+
+#### 2.6. Checking Create Report With Body Part
+When we add a report with body parts, we expect it's data to be correct and the report pool size to increase by 1.
+
+#### 2.7. Checking Create Report With Wrong Date
+When we add a correct partial report with wrong date and body part, we expect the report pool size to increase by 1.
+
+#### 2.8. Checking Create Report With Two Reports
+When we add two reports with the same event name, we expect it's data to be correct and the report pool size to increase by 1 twice.
+
+### 3. Guest Remove Report Tests
+```typescript
     describe("Guest remove report tests", () => {
         beforeEach(async () => await wipe_guest());
         test('checking add report with and remove it', async () =>{
@@ -182,7 +208,7 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
         });
 
 
-        test('checking add report with and remove wiyth wrong index', async () =>{
+        test('checking add report with and remove with wrong index', async () =>{
             const date = new Date(Date.now());
             const fill = new ActiveFill("feeling good", [],valid_body_part_selection, "my", "world");
             const report = fill;
@@ -274,6 +300,30 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
             expect(guest.reports.getReportAmount()).toBe(0);
         });
     });
+```
+#### 3.1. Checking Add Report And Removing It
+We add a report and expect the report pool size to increase by 1. We then delete the report and expect the size to decrease by 1.
+
+#### 3.2. Checking Add Report And Remove With Wrong Index
+We add a report and expect the report pool size to increase by 1. We then delete the wrong report and expect the size to stay the same.
+
+#### 3.3. Checking Add Report And Remove With Wrong Index
+We add a report and expect the report pool size to increase by 1. We then delete the wrong report and expect the size to stay the same.
+
+#### 3.4. Checking Add Report And Remove With Two Items
+We add two reports and expect the report pool size to increase by 1 twice. We then delete the two reports and expect the size to decrease by 1.
+
+#### 3.5. Checking Add Report And Remove With Two Items One Good Second Out Of Range
+We add a report and expect the report pool size to increase by 1. We then delete the same report again and expect the size to stay the same.
+
+#### 3.6. Checking Add Report And Removing Camera Report
+We add two Camera photo reports and expect the report pool size to increase by 1 twice. We then delete one report and expect the size to decrease by 1.
+
+#### 3.7. Checking Remove Report Of Camera
+We add a Camera photo report and expect the report pool size to increase by 1. We then delete the report and expect the size to decrease by 1 and not throw an exeption.
+
+### 4. Guest Summary Tests
+```typescript
     describe("Guest Summary tests", () => {
         
         test('checking getsummary with one report', async () =>{
@@ -308,7 +358,18 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
         });
 
     });
+```
+#### 4.1. Checking getSummary With One Report
+We add a report and expect the report pool size to increase by 1. We then get it's summary and expect it to be identical.
 
+#### 4.2. Checking getSummary With Two Reports
+We add two reports and expect the report pool size to increase by 1 twice. We then get one report's summary and expect it to be identical.
+
+#### 4.3. Checking getSummary With No Reports
+We check there are no reports. We read one report's summary and expect it to be empty.
+
+### 5. Guest Storage Tests
+```typescript
         describe("Guest Storage tests", () => {
             beforeEach(async () => await wipe_guest());
         
@@ -360,7 +421,7 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
             });
     
             
-            test('checking delete Storage with ', async () =>{
+            test('checking delete Storage with getSummary', async () =>{
                         const report1 = fill1;
                 const date2 = new Date(Date.now()-100);
                     const report2 = fill2;
@@ -551,8 +612,33 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
             }
         });
     });
+```
+#### 5.1. Checking getSummary Storage With One Report
+We add a report to Storage and expect the report size pool to increase by 1. We then get the summary from Storage and check it's identical.
 
+#### 5.2. Checking getSummary Storage With Two Reports
+We add two reports to Storage and expect the report size pool to increase by 1 twice. We then get both summaries from Storage and check they are as expected.
 
+#### 5.3. Checking getSummary Storage With Remove
+We add two reports to Storage and expect the report size pool to increase by 1 twice. We then get both summaries from Storage and check they are as expected. Afterwards, we remove one of the reports and check the report pool size decreased by 1.
+
+#### 5.4. Checking Create Report To Storage With One Report
+We add a report to Storage and expect the report size pool to increase by 1. We then get the summary from Storage and check it's identical.
+
+#### 5.5. Checking Create Report To Storage With Two Reports
+We add two reports to Storage and expect the report size pool to increase by 1 twice. We then get both summaries from Storage and check they are as expected.
+
+#### 5.6. Checking Get All From Storage With One Report
+We add a report to Storage and expect the report size pool to increase by 1. We check the report we read from storage is the same as entered. We reload the user and check if the data in storage appears on the reloaded user.
+
+#### 5.7. Checking Get All From Storage With Two Reports
+We add two reports to Storage and expect the report size pool to increase by 1 twice. We check the report we read from storage is the same as entered. We reload the user and check if the data in storage appears on the reloaded user.
+
+#### 5.8. Checking Create Camera Report To Storage With One Report
+We add a Camera report to Storage and expect the report size pool to increase by 1. We then get the summary from Storage and check it's identical.
+
+### 6. Guest getReports Tests
+```typescript
     describe("Guest getReports tests", () => {
         beforeEach(async () => await wipe_guest());
         test('checking getReports with one report', async () =>{
@@ -601,9 +687,18 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
         });
        
     });
+```
+#### 6.1. Checking getReports With One Report
+We add a report and expect the report size pool to increase to 1. We then get all the reports from the last month and check if their size is 1.
 
+#### 6.2. Checking getReports With Two Reports
+We add two reports and expect the report size pool to increase to 2. We then get all the reports from the last month and check if their size is 2.
 
-    
+#### 6.3. Checking getReports With Two Reports And Not One
+We add three reports, of which one is from the previous month. We then get all the reports from the last month and check if their size is 2.
+
+### 7. Guest getReportbyspecificdate Tests
+```typescript
     describe("Guest getReportbyspecificdate tests", () => {
         beforeEach(async () => await wipe_guest());
         test('checking getReportbyspecificdate with one report', async () =>{
@@ -632,8 +727,8 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
         });
        
     });
-
-
+```
+```typescript
     describe("Guest add reports tests", () => {
         beforeEach(async () => await wipe_guest());
         test('checking add report with one report', async () =>{
@@ -663,7 +758,8 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
         });
        
     });
-
+```
+```typescript
     describe("Guest check achievements tests", () => {
         beforeEach(async () => await wipe_guest());
         test('checking check achievements with one data', async () =>{
@@ -740,8 +836,8 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
             expect(achievements?.rewardFillReportInaRow).toBe(2);
         });
     });
-
-
+```
+```typescript
     describe("Guest check achievements Storage tests", () => {
         beforeEach(async () => await wipe_guest());
         test('checking check achievements Storage with one data', async () =>{
@@ -844,7 +940,8 @@ import { makeActiveFill, makeBodyPartSelection } from "../../src/architecture/se
             expect(guest.achievements.rewardFillReport).toStrictEqual(3);
         });
     });
-
+```
+```typescript
     describe("Guest draft tests", () => {
         beforeEach(async () => await wipe_guest());
         test("create draft and retrieve it", () => {
