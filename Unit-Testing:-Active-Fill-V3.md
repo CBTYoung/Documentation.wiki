@@ -1,8 +1,8 @@
 ```typescript
 import { ActiveFill } from "../../../../src/architecture/business_layer/modules/ReportStrategies/ActiveFill";
 import { bodyParts, BodyPartSelection } from "../../../../src/architecture/business_layer/modules/ReportStrategies/BodyPartSelection";
-
-
+```
+```typescript
 describe("Active Fill tests", () => {
    
 
@@ -21,6 +21,8 @@ describe("Active Fill tests", () => {
         expect(() => new ActiveFill("feeling good", [], "stomach", "my", "world")).not.toThrow(ActiveFill.emptyEventError);
     });
 });
+```
+```typecript
 describe("Active Fill Summary tests", () => {
     
     test('checking get summary with all string data', () =>{
