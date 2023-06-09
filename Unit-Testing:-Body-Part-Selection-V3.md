@@ -1,4 +1,4 @@
-1. Body Part Selection Tests:
+### 1. Body Part Selection Tests:
 ```typescript
 import { bodyParts, BodyPartSelection } from "../../../../src/architecture/business_layer/modules/ReportStrategies/BodyPartSelection";
 
@@ -16,8 +16,8 @@ describe("Body Part selection tests", () => {
     })
 });
 ```
-1.1. isStringBodyPart Correct Input
+#### 1.1. isStringBodyPart Correct Input
 We check if we give a body part to the Body Part Selection module to be returned as an instance of BodyPartSelection.
 
-1.2. Adding Empty Event With All Other Variables Filled
+#### 1.2. Adding Empty Event With All Other Variables Filled
 We give a body part to a report with no event and we expect the result to not be of type BodyPartSelection.
