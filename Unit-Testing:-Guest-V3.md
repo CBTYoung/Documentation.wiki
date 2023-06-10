@@ -728,6 +728,14 @@ We add three reports, of which one is from the previous month. We then get all t
        
     });
 ```
+
+#### 7.1. Checking getReportbyspecificdate With One Report
+We add a report and expect the report size pool to increase by 1. We then get all reports by the current date and check if we get the report.
+
+#### 7.2. Checking getReportbyspecificdate With Two Reports One Good
+We add two reports and expect the report size pool to increase by 1 twice. We then get all reports by the current date and check if we get only one correct report.
+
+### 8. Guest Add Reports Tests
 ```typescript
     describe("Guest add reports tests", () => {
         beforeEach(async () => await wipe_guest());
@@ -759,6 +767,14 @@ We add three reports, of which one is from the previous month. We then get all t
        
     });
 ```
+
+#### 8.1. Checking Add Report With One Report
+We add a report and expect the report size pool to increase by 1.
+
+#### 8.2. Checking Add Report With Two Reports
+We add a report and expect the report size pool to increase by 1 twice.
+
+### 9. Guest Check Achievements Tests
 ```typescript
     describe("Guest check achievements tests", () => {
         beforeEach(async () => await wipe_guest());
@@ -837,6 +853,17 @@ We add three reports, of which one is from the previous month. We then get all t
         });
     });
 ```
+
+#### 9.1. Checking Check Achievements With One Data
+We add a report and expect the report size pool to increase by 1. We then check if the rewards for achievements changed accordingly.
+
+#### 9.2. Checking Check Achievements With Three Good Data
+We add three reports consecutively and check if the rewards and streaks change accordingly.
+
+#### 9.3. Checking Check Achievements With Three Good Data Two In Same Day
+We add three reports of which two of them are consecutively and one in the same day, and check if the rewards and streaks change accordingly.
+
+### 10. Guest Check Achievements Storage Tests
 ```typescript
     describe("Guest check achievements Storage tests", () => {
         beforeEach(async () => await wipe_guest());
@@ -941,6 +968,20 @@ We add three reports, of which one is from the previous month. We then get all t
         });
     });
 ```
+
+#### 10.1. Checking Check Achievements Storage With One Data
+We add a report to Storage and expect the report size pool to increase by 1. We then check if the rewards for achievements changed accordingly.
+
+#### 10.2. Checking Check Achievements Storage With Three Good Data
+We add three reports to Storage consecutively and check if the rewards and streaks change accordingly.
+
+#### 10.3. Checking Check Achievements Storage With Three Good Data Two In Same Day
+We add three reports to Storage of which two of them are consecutively and one in the same day, and check if the rewards and streaks change accordingly.
+
+#### 10.4. Checking getachievementsfromStorage With Three Good Data Two In Same Day
+We add three reports to Storage of which two of them are consecutively and one in the same day, and check if the rewards and streaks change accordingly. Afterwards, we reload the Achievements and check if the data was saved correctly.
+
+### 11. Guest Draft Tests
 ```typescript
     describe("Guest draft tests", () => {
         beforeEach(async () => await wipe_guest());
@@ -963,3 +1004,9 @@ We add three reports, of which one is from the previous month. We then get all t
         });
     });
 ```
+
+#### 11.1 Create Draft And Retrieve It
+We create a draft of a report. We then retrieve it.
+
+#### 11.2 Create Draft And Retrieve It From Memory
+We create a draft of a report. We then reload the draft and retrieve it.
