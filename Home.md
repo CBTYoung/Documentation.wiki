@@ -14,10 +14,13 @@
 ## Third Iteration 
 * [Third Iteration - Application Requirements Document](https://github.com/CBTYoung/Documentation/wiki/Third-Iteration-Application-Requirements-Document)
 * [Third Iteration - Application Design Document](https://github.com/CBTYoung/Documentation/wiki/Third-Iteration-Application-Design-Document)
+* [User_Manual.pdf](https://github.com/CBTYoung/Documentation/files/11746365/default.pdf)
+
 * [Diagrams](https://app.diagrams.net/#G1PbeXxRYTjgI5FPU_LIOg-SGmPpugxW6P#%7B%22pageId%22%3A%22pUVuT1GwV_uJKa4eFQn6%22%7D)
 
 ## Implementation
 * Acceptance Tests Implementation
 * Unit Tests
 * Parallel tests
+
 * Statechart diagrams
